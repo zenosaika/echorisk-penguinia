@@ -1,0 +1,15 @@
+*.pt
+*.pth
+*.pkl
+*.part
+*.npz
+*.dcm
+submission/task*/checkpoints/
+/weights/echonet/
+/data/
+/outputs/
+/out/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our paper."
+title: "Orthogonalising LVEF: Cyclic Consistency and Expert Cavity Supervision"
+authors:
+  - family-names: Phenhiran
+    given-names: Phuree
+  - family-names: Samansee
+    given-names: Askas
+  - family-names: Palawan
+    given-names: Chamil
+  - family-names: Suntudkan
+    given-names: Supakorn
+preferred-citation:
+  type: conference-paper
+  title: "Orthogonalising LVEF: Cyclic Consistency and Expert Cavity Supervision"
+  authors:
+    - family-names: Phenhiran
+      given-names: Phuree
+    - family-names: Samansee
+      given-names: Askas
+    - family-names: Palawan
+      given-names: Chamil
+    - family-names: Suntudkan
+      given-names: Supakorn
+  collection-title: "MICCAI 2026 Satellite Events"
+  collection-type: proceedings
+  series: "Lecture Notes in Computer Science"
+  volume: 17268
+  publisher:
+    name: Springer
+  year: 2026
+  doi: "10.1007/978-3-032-43983-3_4"
